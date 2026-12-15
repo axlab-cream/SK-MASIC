@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-14T07:27:55.214Z",
-  "source": "harvest-20261214.json (패턴 수확)",
+  "syncedAt": "2026-12-15T13:47:01.150Z",
+  "source": "harvest-20261215.json (패턴 수확)",
   "note": "가격이 null 인 항목은 needsPriceConfirm=true 다. 오버라이드 CSV 로 확정한다.",
   "products": [
     {
@@ -46,7 +46,7 @@
       "image": "02_data/assets/trimmed/G000070185.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070185",
-      "harvestedAt": "2026-12-14T07:20:16.087Z",
+      "harvestedAt": "2026-12-15T13:38:08.383Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -76,12 +76,7 @@
       "sizes": null,
       "title": "MEGA ICE 얼음정수기 mini | 구독 | 방문관리, 냉온정얼음, 내추럴 화이트 | WPUIAC606SNW | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
-        17950,
         21950,
-        23450,
-        25450,
         43900,
         62900,
         263400
@@ -102,7 +97,7 @@
       "image": "02_data/assets/trimmed/G000069931.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069931",
-      "harvestedAt": "2026-12-14T07:20:20.592Z",
+      "harvestedAt": "2026-12-15T13:38:13.899Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -157,7 +152,7 @@
       "image": "02_data/assets/trimmed/G000070093.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070093",
-      "harvestedAt": "2026-12-14T07:20:25.385Z",
+      "harvestedAt": "2026-12-15T13:38:19.022Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -212,7 +207,7 @@
       "image": "02_data/assets/trimmed/G000070092.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070092",
-      "harvestedAt": "2026-12-14T07:20:30.690Z",
+      "harvestedAt": "2026-12-15T13:38:24.465Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -267,7 +262,7 @@
       "image": "02_data/assets/trimmed/G000070091.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070091",
-      "harvestedAt": "2026-12-14T07:20:35.607Z",
+      "harvestedAt": "2026-12-15T13:38:30.593Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -297,11 +292,6 @@
       "sizes": null,
       "title": "MEGA ICE 얼음정수기 | 구독 | 방문관리, 냉온정얼음, 뉴트럴 실버 | WPUIAC506SNS | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
-        17950,
-        23450,
-        25450,
         27450,
         54900,
         73900,
@@ -323,7 +313,7 @@
       "image": "02_data/assets/trimmed/G000070090.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070090",
-      "harvestedAt": "2026-12-14T07:20:40.719Z",
+      "harvestedAt": "2026-12-15T13:38:36.375Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -379,7 +369,7 @@
       "image": "02_data/assets/trimmed/G000070089.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070089",
-      "harvestedAt": "2026-12-14T07:20:45.842Z",
+      "harvestedAt": "2026-12-15T13:38:42.549Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -409,10 +399,6 @@
       "sizes": null,
       "title": "PSG 원코크 플러스 얼음물 정수기 | 구독 | 방문관리, 냉온정얼음, 뉴트럴실버 | WPUIAC425PNS | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
-        17950,
-        23450,
         25450,
         50900,
         68900,
@@ -434,7 +420,7 @@
       "image": "02_data/assets/trimmed/G000070088.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070088",
-      "harvestedAt": "2026-12-14T07:20:50.930Z",
+      "harvestedAt": "2026-12-15T13:38:48.628Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -489,7 +475,7 @@
       "image": "02_data/assets/trimmed/G000070087.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070087",
-      "harvestedAt": "2026-12-14T07:20:56.255Z",
+      "harvestedAt": "2026-12-15T13:38:54.083Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -519,10 +505,6 @@
       "sizes": null,
       "title": "원코크 플러스 얼음물 정수기 | 구독 | 방문관리, 냉온정얼음, 뉴트럴실버 | WPUIAC425SNS | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
-        17950,
-        23450,
         25450,
         50900,
         68900,
@@ -544,7 +526,7 @@
       "image": "02_data/assets/trimmed/G000070086.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070086",
-      "harvestedAt": "2026-12-14T07:21:01.461Z",
+      "harvestedAt": "2026-12-15T13:38:59.411Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -599,7 +581,7 @@
       "image": "02_data/assets/trimmed/G000070085.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070085",
-      "harvestedAt": "2026-12-14T07:21:05.849Z",
+      "harvestedAt": "2026-12-15T13:39:04.360Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -629,12 +611,7 @@
       "sizes": null,
       "title": "MEGA ICE 얼음정수기 mini | 구독 | 셀프관리, 냉온정얼음, 내추럴 화이트 | WPUIAC606SNW | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
-        17950,
         21450,
-        23450,
-        25450,
         42900,
         61900,
         257400
@@ -655,7 +632,7 @@
       "image": "02_data/assets/trimmed/G000069932.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069932",
-      "harvestedAt": "2026-12-14T07:21:11.031Z",
+      "harvestedAt": "2026-12-15T13:39:09.763Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -711,118 +688,7 @@
       "image": "02_data/assets/trimmed/G000069934.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069934",
-      "harvestedAt": "2026-12-14T07:21:15.875Z",
-      "needsPriceConfirm": false,
-      "needsReview": false
-    },
-    {
-      "goodsId": "G000069846",
-      "model": "WPUIAC506SNW",
-      "name": "MEGA ICE 얼음정수기",
-      "kind": "purifier",
-      "care": "방문관리",
-      "feature": "냉온정얼음",
-      "color": "내추럴 화이트",
-      "term": 7,
-      "ice": true,
-      "base": 70900,
-      "sale": 51900,
-      "partner": null,
-      "promoPrice": 25950,
-      "promoTerms": {
-        "months": 12,
-        "fromMonth": 13,
-        "afterPrice": 51900
-      },
-      "partnerMax": 28000,
-      "careCycle": 4,
-      "obligMonths": 84,
-      "filterKey": null,
-      "sizes": null,
-      "title": "MEGA ICE 얼음정수기 | 구독 | 방문관리, 냉온정얼음, 내추럴 화이트 | WPUIAC506SNW | SK매직몰",
-      "priceCandidates": [
-        9950,
-        13200,
-        17950,
-        23450,
-        25450,
-        25950,
-        51900,
-        70900,
-        311400
-      ],
-      "promo": [
-        "사은품",
-        "반값",
-        "구독료할인"
-      ],
-      "images": [
-        "https://static.skmagic.com/image/goods/G000069846/G000069846_1.png",
-        "https://static.skmagic.com/image/goods/G000069846/G000069846_2.png",
-        "https://static.skmagic.com/image/goods/G000069846/G000069846_3.png",
-        "https://static.skmagic.com/image/goods/G000069846/G000069846_4.png",
-        "https://static.skmagic.com/image/goods/G000069846/G000069846_5.png",
-        "https://static.skmagic.com/image/goods/G000069846/G000069846_6.png"
-      ],
-      "image": "02_data/assets/trimmed/G000069846.png",
-      "category": "정수기",
-      "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069846",
-      "harvestedAt": "2026-12-14T07:21:21.005Z",
-      "needsPriceConfirm": false,
-      "needsReview": false
-    },
-    {
-      "goodsId": "G000069844",
-      "model": "WPUMAC306SWH",
-      "name": "투워터 정수기",
-      "kind": "purifier",
-      "care": "셀프관리",
-      "feature": "냉온정",
-      "color": "화이트",
-      "term": 6,
-      "ice": false,
-      "base": 57900,
-      "sale": 35900,
-      "partner": null,
-      "promoPrice": 17950,
-      "promoTerms": {
-        "months": 12,
-        "fromMonth": 13,
-        "afterPrice": 35900
-      },
-      "partnerMax": 28000,
-      "careCycle": 12,
-      "obligMonths": 72,
-      "filterKey": null,
-      "sizes": null,
-      "title": "투워터 정수기 | 구독 | 셀프관리, 냉온정, 화이트 | WPUMAC306SWH | SK매직몰",
-      "priceCandidates": [
-        9950,
-        13200,
-        17950,
-        23450,
-        25450,
-        35900,
-        57900,
-        215400
-      ],
-      "promo": [
-        "사은품",
-        "반값",
-        "구독료할인"
-      ],
-      "images": [
-        "https://static.skmagic.com/image/goods/G000069844/G000069844_1.png",
-        "https://static.skmagic.com/image/goods/G000069844/G000069844_2.png",
-        "https://static.skmagic.com/image/goods/G000069844/G000069844_3.png",
-        "https://static.skmagic.com/image/goods/G000069844/G000069844_4.png",
-        "https://static.skmagic.com/image/goods/G000069844/G000069844_5.png",
-        "https://static.skmagic.com/image/goods/G000069844/G000069844_6.png"
-      ],
-      "image": "02_data/assets/trimmed/G000069844.png",
-      "category": "정수기",
-      "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069844",
-      "harvestedAt": "2026-12-14T07:21:26.197Z",
+      "harvestedAt": "2026-12-15T13:39:15.601Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -878,7 +744,7 @@
       "image": "02_data/assets/trimmed/G000069933.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069933",
-      "harvestedAt": "2026-12-14T07:21:30.859Z",
+      "harvestedAt": "2026-12-15T13:39:21.605Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -934,7 +800,7 @@
       "image": "02_data/assets/trimmed/G000069936.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069936",
-      "harvestedAt": "2026-12-14T07:21:35.798Z",
+      "harvestedAt": "2026-12-15T13:39:27.930Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -990,7 +856,7 @@
       "image": "02_data/assets/trimmed/G000069935.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069935",
-      "harvestedAt": "2026-12-14T07:21:41.105Z",
+      "harvestedAt": "2026-12-15T13:39:34.366Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1046,7 +912,7 @@
       "image": "02_data/assets/trimmed/G000069848.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069848",
-      "harvestedAt": "2026-12-14T07:21:46.094Z",
+      "harvestedAt": "2026-12-15T13:39:40.218Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1101,7 +967,58 @@
       "image": "02_data/assets/trimmed/G000069847.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069847",
-      "harvestedAt": "2026-12-14T07:21:51.464Z",
+      "harvestedAt": "2026-12-15T13:39:45.621Z",
+      "needsPriceConfirm": false,
+      "needsReview": false
+    },
+    {
+      "goodsId": "G000069846",
+      "model": "WPUIAC506SNW",
+      "name": "MEGA ICE 얼음정수기",
+      "kind": "purifier",
+      "care": "방문관리",
+      "feature": "냉온정얼음",
+      "color": "내추럴 화이트",
+      "term": 7,
+      "ice": true,
+      "base": 70900,
+      "sale": 51900,
+      "partner": null,
+      "promoPrice": 25950,
+      "promoTerms": {
+        "months": 12,
+        "fromMonth": 13,
+        "afterPrice": 51900
+      },
+      "partnerMax": 28000,
+      "careCycle": 4,
+      "obligMonths": 84,
+      "filterKey": null,
+      "sizes": null,
+      "title": "MEGA ICE 얼음정수기 | 구독 | 방문관리, 냉온정얼음, 내추럴 화이트 | WPUIAC506SNW | SK매직몰",
+      "priceCandidates": [
+        25950,
+        51900,
+        70900,
+        311400
+      ],
+      "promo": [
+        "사은품",
+        "반값",
+        "구독료할인"
+      ],
+      "images": [
+        "https://static.skmagic.com/image/goods/G000069846/G000069846_1.png",
+        "https://static.skmagic.com/image/goods/G000069846/G000069846_2.png",
+        "https://static.skmagic.com/image/goods/G000069846/G000069846_3.png",
+        "https://static.skmagic.com/image/goods/G000069846/G000069846_4.png",
+        "https://static.skmagic.com/image/goods/G000069846/G000069846_5.png",
+        "https://static.skmagic.com/image/goods/G000069846/G000069846_6.png"
+      ],
+      "image": "02_data/assets/trimmed/G000069846.png",
+      "category": "정수기",
+      "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069846",
+      "harvestedAt": "2026-12-15T13:39:51.398Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1156,7 +1073,58 @@
       "image": "02_data/assets/trimmed/G000069849.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069849",
-      "harvestedAt": "2026-12-14T07:21:56.279Z",
+      "harvestedAt": "2026-12-15T13:39:57.339Z",
+      "needsPriceConfirm": false,
+      "needsReview": false
+    },
+    {
+      "goodsId": "G000069844",
+      "model": "WPUMAC306SWH",
+      "name": "투워터 정수기",
+      "kind": "purifier",
+      "care": "셀프관리",
+      "feature": "냉온정",
+      "color": "화이트",
+      "term": 6,
+      "ice": false,
+      "base": 57900,
+      "sale": 35900,
+      "partner": null,
+      "promoPrice": 17950,
+      "promoTerms": {
+        "months": 12,
+        "fromMonth": 13,
+        "afterPrice": 35900
+      },
+      "partnerMax": 28000,
+      "careCycle": 12,
+      "obligMonths": 72,
+      "filterKey": null,
+      "sizes": null,
+      "title": "투워터 정수기 | 구독 | 셀프관리, 냉온정, 화이트 | WPUMAC306SWH | SK매직몰",
+      "priceCandidates": [
+        17950,
+        35900,
+        57900,
+        215400
+      ],
+      "promo": [
+        "사은품",
+        "반값",
+        "구독료할인"
+      ],
+      "images": [
+        "https://static.skmagic.com/image/goods/G000069844/G000069844_1.png",
+        "https://static.skmagic.com/image/goods/G000069844/G000069844_2.png",
+        "https://static.skmagic.com/image/goods/G000069844/G000069844_3.png",
+        "https://static.skmagic.com/image/goods/G000069844/G000069844_4.png",
+        "https://static.skmagic.com/image/goods/G000069844/G000069844_5.png",
+        "https://static.skmagic.com/image/goods/G000069844/G000069844_6.png"
+      ],
+      "image": "02_data/assets/trimmed/G000069844.png",
+      "category": "정수기",
+      "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069844",
+      "harvestedAt": "2026-12-15T13:40:02.947Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1186,12 +1154,7 @@
       "sizes": null,
       "title": "투워터 정수기 | 구독 | 방문관리, 냉온정, 화이트 | WPUMAC306SWH | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
-        17950,
         19450,
-        23450,
-        25450,
         38900,
         60900,
         233400
@@ -1212,7 +1175,7 @@
       "image": "02_data/assets/trimmed/G000069843.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069843",
-      "harvestedAt": "2026-12-14T07:22:00.946Z",
+      "harvestedAt": "2026-12-15T13:40:08.493Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1267,7 +1230,7 @@
       "image": "02_data/assets/trimmed/G000069285.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069285",
-      "harvestedAt": "2026-12-14T07:22:06.147Z",
+      "harvestedAt": "2026-12-15T13:40:15.044Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1323,7 +1286,7 @@
       "image": "02_data/assets/trimmed/G000069284.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069284",
-      "harvestedAt": "2026-12-14T07:22:11.152Z",
+      "harvestedAt": "2026-12-15T13:40:21.294Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1378,7 +1341,7 @@
       "image": "02_data/assets/trimmed/G000069283.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069283",
-      "harvestedAt": "2026-12-14T07:22:16.086Z",
+      "harvestedAt": "2026-12-15T13:40:27.879Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1434,7 +1397,7 @@
       "image": "02_data/assets/trimmed/G000069282.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069282",
-      "harvestedAt": "2026-12-14T07:22:22.456Z",
+      "harvestedAt": "2026-12-15T13:40:36.660Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1490,54 +1453,7 @@
       "image": "02_data/assets/trimmed/G000069345.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069345",
-      "harvestedAt": "2026-12-14T07:22:27.650Z",
-      "needsPriceConfirm": false,
-      "needsReview": false
-    },
-    {
-      "goodsId": "G000062320",
-      "model": "WPUIC110FRSL",
-      "name": "FS직수 얼음 정수기 프리스탠딩",
-      "kind": "purifier",
-      "care": "방문관리",
-      "feature": "냉온정얼음",
-      "color": null,
-      "term": 5,
-      "ice": true,
-      "base": 69900,
-      "sale": 54900,
-      "partner": null,
-      "promoPrice": null,
-      "promoTerms": null,
-      "partnerMax": 28000,
-      "careCycle": 4,
-      "obligMonths": 60,
-      "filterKey": "ice",
-      "sizes": null,
-      "title": "FS직수 얼음 정수기 프리스탠딩 | 구독 | 방문관리, 냉온정얼음, UV안심케어 | WPUIC110FRSL | SK매직몰",
-      "priceCandidates": [
-        15000,
-        54900,
-        69900,
-        900000
-      ],
-      "promo": [
-        "사은품",
-        "설치비면제",
-        "등록비면제"
-      ],
-      "images": [
-        "https://static.skmagic.com/image/goods/G000062320/G000062320_1.jpg",
-        "https://static.skmagic.com/image/goods/G000062320/G000062320_2.png",
-        "https://static.skmagic.com/image/goods/G000062320/G000062320_3.png",
-        "https://static.skmagic.com/image/goods/G000062320/G000062320_4.png",
-        "https://static.skmagic.com/image/goods/G000062320/G000062320_5.png",
-        "https://static.skmagic.com/image/goods/G000062320/G000062320_6.png"
-      ],
-      "image": "02_data/assets/trimmed/G000062320.png",
-      "category": "정수기",
-      "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000062320",
-      "harvestedAt": "2026-12-14T07:22:32.009Z",
+      "harvestedAt": "2026-12-15T13:40:43.074Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1592,7 +1508,7 @@
       "image": "02_data/assets/trimmed/G000069346.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069346",
-      "harvestedAt": "2026-12-14T07:22:37.329Z",
+      "harvestedAt": "2026-12-15T13:40:49.405Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1648,7 +1564,7 @@
       "image": "02_data/assets/trimmed/G000069348.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069348",
-      "harvestedAt": "2026-12-14T07:22:42.576Z",
+      "harvestedAt": "2026-12-15T13:40:56.015Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1703,7 +1619,54 @@
       "image": "02_data/assets/trimmed/G000069349.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069349",
-      "harvestedAt": "2026-12-14T07:22:48.085Z",
+      "harvestedAt": "2026-12-15T13:41:01.877Z",
+      "needsPriceConfirm": false,
+      "needsReview": false
+    },
+    {
+      "goodsId": "G000062320",
+      "model": "WPUIC110FRSL",
+      "name": "FS직수 얼음 정수기 프리스탠딩",
+      "kind": "purifier",
+      "care": "방문관리",
+      "feature": "냉온정얼음",
+      "color": null,
+      "term": 5,
+      "ice": true,
+      "base": 69900,
+      "sale": 54900,
+      "partner": null,
+      "promoPrice": null,
+      "promoTerms": null,
+      "partnerMax": 28000,
+      "careCycle": 4,
+      "obligMonths": 60,
+      "filterKey": "ice",
+      "sizes": null,
+      "title": "FS직수 얼음 정수기 프리스탠딩 | 구독 | 방문관리, 냉온정얼음, UV안심케어 | WPUIC110FRSL | SK매직몰",
+      "priceCandidates": [
+        15000,
+        54900,
+        69900,
+        900000
+      ],
+      "promo": [
+        "사은품",
+        "설치비면제",
+        "등록비면제"
+      ],
+      "images": [
+        "https://static.skmagic.com/image/goods/G000062320/G000062320_1.jpg",
+        "https://static.skmagic.com/image/goods/G000062320/G000062320_2.png",
+        "https://static.skmagic.com/image/goods/G000062320/G000062320_3.png",
+        "https://static.skmagic.com/image/goods/G000062320/G000062320_4.png",
+        "https://static.skmagic.com/image/goods/G000062320/G000062320_5.png",
+        "https://static.skmagic.com/image/goods/G000062320/G000062320_6.png"
+      ],
+      "image": "02_data/assets/trimmed/G000062320.png",
+      "category": "정수기",
+      "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000062320",
+      "harvestedAt": "2026-12-15T13:41:06.801Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1733,12 +1696,7 @@
       "sizes": null,
       "title": "초소형 플러스 직수 정수기 | 구독 | 방문관리, 냉온정, 내추럴 화이트 | WPUJAC115DNW | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
         16200,
-        17950,
-        23450,
-        25450,
         32400,
         54900,
         194400
@@ -1759,7 +1717,7 @@
       "image": "02_data/assets/trimmed/G000069985.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069985",
-      "harvestedAt": "2026-12-14T07:22:53.686Z",
+      "harvestedAt": "2026-12-15T13:41:12.962Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1815,7 +1773,7 @@
       "image": "02_data/assets/trimmed/G000069986.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069986",
-      "harvestedAt": "2026-12-14T07:22:58.533Z",
+      "harvestedAt": "2026-12-15T13:41:18.346Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1871,7 +1829,7 @@
       "image": "02_data/assets/trimmed/G000069988.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069988",
-      "harvestedAt": "2026-12-14T07:23:03.331Z",
+      "harvestedAt": "2026-12-15T13:41:24.039Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1927,7 +1885,7 @@
       "image": "02_data/assets/trimmed/G000069987.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069987",
-      "harvestedAt": "2026-12-14T07:23:08.437Z",
+      "harvestedAt": "2026-12-15T13:41:29.717Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -1977,7 +1935,7 @@
       "image": "02_data/assets/trimmed/G000070012.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070012",
-      "harvestedAt": "2026-12-14T07:23:13.578Z",
+      "harvestedAt": "2026-12-15T13:41:35.851Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2032,7 +1990,7 @@
       "image": "02_data/assets/trimmed/G000070011.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070011",
-      "harvestedAt": "2026-12-14T07:23:18.207Z",
+      "harvestedAt": "2026-12-15T13:41:41.147Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2043,7 +2001,7 @@
       "kind": "purifier",
       "care": "셀프관리",
       "feature": "냉온정",
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 48900,
@@ -2062,12 +2020,7 @@
       "sizes": null,
       "title": "초소형 직수 정수기 | 구독 | 셀프관리, 냉온정, 파스텔블루 | WPUJAC104DPB | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
         14200,
-        17950,
-        23450,
-        25450,
         28400,
         48900
       ],
@@ -2087,7 +2040,7 @@
       "image": "02_data/assets/trimmed/G000070010.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070010",
-      "harvestedAt": "2026-12-14T07:23:23.152Z",
+      "harvestedAt": "2026-12-15T13:41:47.047Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2142,7 +2095,7 @@
       "image": "02_data/assets/trimmed/G000070009.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070009",
-      "harvestedAt": "2026-12-14T07:23:28.250Z",
+      "harvestedAt": "2026-12-15T13:41:52.496Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2197,7 +2150,7 @@
       "image": "02_data/assets/trimmed/G000070008.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070008",
-      "harvestedAt": "2026-12-14T07:23:33.338Z",
+      "harvestedAt": "2026-12-15T13:41:58.171Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2252,7 +2205,7 @@
       "image": "02_data/assets/trimmed/G000070007.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070007",
-      "harvestedAt": "2026-12-14T07:23:38.150Z",
+      "harvestedAt": "2026-12-15T13:42:03.541Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2282,12 +2235,7 @@
       "sizes": null,
       "title": "초소형 직수 정수기 | 구독 | 셀프관리, 냉온정, 화이트 | WPUJAC104DWH | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
         14200,
-        17950,
-        23450,
-        25450,
         28400,
         48900
       ],
@@ -2307,7 +2255,7 @@
       "image": "02_data/assets/trimmed/G000070006.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070006",
-      "harvestedAt": "2026-12-14T07:23:42.860Z",
+      "harvestedAt": "2026-12-15T13:42:09.189Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2318,7 +2266,7 @@
       "kind": "purifier",
       "care": "방문관리",
       "feature": "냉온",
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 6,
       "ice": false,
       "base": 37900,
@@ -2333,12 +2281,7 @@
       "sizes": null,
       "title": "그랜드 정수기 프리스탠딩 | 구독 | 방문관리, 냉온, 스테인리스 탱크, 상수도 | WPUB600FECWH | SK매직몰",
       "priceCandidates": [
-        9950,
         10000,
-        13200,
-        17950,
-        23450,
-        25450,
         27900,
         37900,
         720000
@@ -2359,7 +2302,7 @@
       "image": "02_data/assets/trimmed/G000070165.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070165",
-      "harvestedAt": "2026-12-14T07:23:46.418Z",
+      "harvestedAt": "2026-12-15T13:42:13.428Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2386,11 +2329,6 @@
       "title": "뉴슬림 플러스 정수기(지하수) | 구독 | 방문관리, 냉온정, 화이트, RO필터 | WPUTDC10RRNW | SK매직몰",
       "priceCandidates": [
         5000,
-        9950,
-        13200,
-        17950,
-        23450,
-        25450,
         26900,
         31900,
         360000
@@ -2411,7 +2349,7 @@
       "image": "02_data/assets/trimmed/G000069307.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069307",
-      "harvestedAt": "2026-12-14T07:23:50.783Z",
+      "harvestedAt": "2026-12-15T13:42:18.043Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2438,13 +2376,8 @@
       "title": "뉴슬림 플러스 정수기 | 구독 | 방문관리, 냉온정, 화이트, UF필터 | WPUTDC104RNW | SK매직몰",
       "priceCandidates": [
         5000,
-        9950,
-        13200,
-        17950,
         18900,
-        23450,
         23900,
-        25450,
         360000
       ],
       "promo": [
@@ -2463,7 +2396,7 @@
       "image": "02_data/assets/trimmed/G000069303.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069303",
-      "harvestedAt": "2026-12-14T07:23:54.227Z",
+      "harvestedAt": "2026-12-15T13:42:22.903Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2510,7 +2443,7 @@
       "image": "02_data/assets/trimmed/G000069304.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069304",
-      "harvestedAt": "2026-12-14T07:23:57.971Z",
+      "harvestedAt": "2026-12-15T13:42:28.653Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2557,7 +2490,7 @@
       "image": "02_data/assets/trimmed/G000069361.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069361",
-      "harvestedAt": "2026-12-14T07:24:01.885Z",
+      "harvestedAt": "2026-12-15T13:42:32.878Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2604,7 +2537,7 @@
       "image": "02_data/assets/trimmed/G000069362.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069362",
-      "harvestedAt": "2026-12-14T07:24:05.349Z",
+      "harvestedAt": "2026-12-15T13:42:37.118Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2615,7 +2548,7 @@
       "kind": "purifier",
       "care": "방문관리",
       "feature": "냉온",
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 6,
       "ice": false,
       "base": 44900,
@@ -2630,12 +2563,7 @@
       "sizes": null,
       "title": "그랜드 정수기 프리스탠딩(지하수) | 구독 | 방문관리, 냉온 , 스테인리스 탱크 | WPUB610FREWH | SK매직몰",
       "priceCandidates": [
-        9950,
         10000,
-        13200,
-        17950,
-        23450,
-        25450,
         34900,
         44900,
         720000
@@ -2656,7 +2584,7 @@
       "image": "02_data/assets/trimmed/G000065042.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000065042",
-      "harvestedAt": "2026-12-14T07:24:08.891Z",
+      "harvestedAt": "2026-12-15T13:42:41.153Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2683,12 +2611,7 @@
       "title": "뉴슬림 플러스 정수기 | 구독 | 방문관리, 냉온정, 화이트, 나노필터 | WPUTDC114RNW | SK매직몰",
       "priceCandidates": [
         5000,
-        9950,
-        13200,
-        17950,
         21900,
-        23450,
-        25450,
         26900,
         360000
       ],
@@ -2708,7 +2631,7 @@
       "image": "02_data/assets/trimmed/G000069305.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069305",
-      "harvestedAt": "2026-12-14T07:24:13.107Z",
+      "harvestedAt": "2026-12-15T13:42:47.026Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2755,7 +2678,7 @@
       "image": "02_data/assets/trimmed/G000069306.png",
       "category": "정수기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069306",
-      "harvestedAt": "2026-12-14T07:24:16.932Z",
+      "harvestedAt": "2026-12-15T13:42:51.817Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2809,7 +2732,7 @@
       "image": "02_data/assets/trimmed/G000069682.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069682",
-      "harvestedAt": "2026-12-14T07:24:22.009Z",
+      "harvestedAt": "2026-12-15T13:42:57.181Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2840,12 +2763,7 @@
       "title": "15평 올클린 공기청정기 | 구독 | 셀프관리, 화이트 | ACL15C1ASKWH | SK매직몰",
       "priceCandidates": [
         8950,
-        9950,
-        13200,
         17900,
-        17950,
-        23450,
-        25450,
         27900
       ],
       "promo": [
@@ -2864,7 +2782,7 @@
       "image": "02_data/assets/trimmed/G000069681.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069681",
-      "harvestedAt": "2026-12-14T07:24:26.485Z",
+      "harvestedAt": "2026-12-15T13:43:01.483Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2875,7 +2793,7 @@
       "kind": "air",
       "care": "셀프관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 6,
       "ice": false,
       "base": 33900,
@@ -2894,13 +2812,8 @@
       "sizes": null,
       "title": "25평 올클린 공기청정기 | 구독 | 셀프관리 | ACL25C1ASKCE | SK매직몰",
       "priceCandidates": [
-        9950,
         11950,
-        13200,
-        17950,
-        23450,
         23900,
-        25450,
         33900
       ],
       "promo": [
@@ -2919,7 +2832,7 @@
       "image": "02_data/assets/trimmed/G000069683.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069683",
-      "harvestedAt": "2026-12-14T07:24:31.009Z",
+      "harvestedAt": "2026-12-15T13:43:06.464Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -2949,12 +2862,7 @@
       "sizes": null,
       "title": "22평 올클린 디아트 공기청정기 | 구독 | 방문관리, 오트밀 베이지, 알러지 필터 | ACL22C1ASKOB | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
         14450,
-        17950,
-        23450,
-        25450,
         28900,
         41900
       ],
@@ -2974,7 +2882,7 @@
       "image": "02_data/assets/trimmed/G000069142.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069142",
-      "harvestedAt": "2026-12-14T07:24:35.955Z",
+      "harvestedAt": "2026-12-15T13:43:10.674Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3004,13 +2912,8 @@
       "sizes": null,
       "title": "22평 올클린 디아트 공기청정기 | ALL | 셀프관리, 오트밀 베이지 | ACL22C1ASKOB | SK매직몰",
       "priceCandidates": [
-        9950,
         12450,
-        13200,
-        17950,
-        23450,
         24900,
-        25450,
         37900
       ],
       "promo": [
@@ -3028,7 +2931,7 @@
       "image": "02_data/assets/trimmed/G000067185.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067185",
-      "harvestedAt": "2026-12-14T07:24:40.886Z",
+      "harvestedAt": "2026-12-15T13:43:15.938Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3077,7 +2980,7 @@
       "image": "02_data/assets/trimmed/G000067181.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067181",
-      "harvestedAt": "2026-12-14T07:24:46.000Z",
+      "harvestedAt": "2026-12-15T13:43:21.729Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3126,7 +3029,7 @@
       "image": "02_data/assets/trimmed/G000067189.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067189",
-      "harvestedAt": "2026-12-14T07:24:51.366Z",
+      "harvestedAt": "2026-12-15T13:43:27.509Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3156,12 +3059,7 @@
       "sizes": null,
       "title": "22평 올클린 디아트 공기청정기 | 구독 | 방문관리, 오트밀 베이지, 펫 필터 | ACL22C1ASKOB | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
         14450,
-        17950,
-        23450,
-        25450,
         28900,
         41900
       ],
@@ -3181,7 +3079,7 @@
       "image": "02_data/assets/trimmed/G000069143.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069143",
-      "harvestedAt": "2026-12-14T07:24:56.992Z",
+      "harvestedAt": "2026-12-15T13:43:33.195Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3235,7 +3133,7 @@
       "image": "02_data/assets/trimmed/G000067184.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067184",
-      "harvestedAt": "2026-12-14T07:25:01.834Z",
+      "harvestedAt": "2026-12-15T13:43:38.695Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3265,13 +3163,8 @@
       "sizes": null,
       "title": "22평 올클린 디아트 공기청정기 | ALL | 셀프관리, 다크그린 | ACL22C2ASKZG | SK매직몰",
       "priceCandidates": [
-        9950,
         12450,
-        13200,
-        17950,
-        23450,
         24900,
-        25450,
         37900
       ],
       "promo": [
@@ -3289,7 +3182,7 @@
       "image": "02_data/assets/trimmed/G000067183.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067183",
-      "harvestedAt": "2026-12-14T07:25:06.971Z",
+      "harvestedAt": "2026-12-15T13:43:45.581Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3319,12 +3212,7 @@
       "sizes": null,
       "title": "22평 올클린 디아트 공기청정기 | ALL | 방문관리, 다크그린 | ACL22C2ASKZG | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
         13950,
-        17950,
-        23450,
-        25450,
         27900,
         40900
       ],
@@ -3343,7 +3231,7 @@
       "image": "02_data/assets/trimmed/G000067182.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067182",
-      "harvestedAt": "2026-12-14T07:25:11.471Z",
+      "harvestedAt": "2026-12-15T13:43:52.062Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3396,7 +3284,7 @@
       "image": "02_data/assets/trimmed/G000067179.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067179",
-      "harvestedAt": "2026-12-14T07:25:16.809Z",
+      "harvestedAt": "2026-12-15T13:43:58.977Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3440,7 +3328,7 @@
       "image": "02_data/assets/trimmed/G000061081.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000061081",
-      "harvestedAt": "2026-12-14T07:25:21.853Z",
+      "harvestedAt": "2026-12-15T13:44:04.710Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3451,7 +3339,7 @@
       "kind": "air",
       "care": "방문관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 5,
       "ice": false,
       "base": 22900,
@@ -3466,14 +3354,9 @@
       "sizes": null,
       "title": "13평 코어 360˚ 공기청정기 | ALL | Lite(방문주기12개월) | ACL131T0CJDG | SK매직몰",
       "priceCandidates": [
-        9950,
         10000,
         12900,
-        13200,
-        17950,
         22900,
-        23450,
-        25450,
         600000
       ],
       "promo": [
@@ -3492,7 +3375,7 @@
       "image": "02_data/assets/trimmed/G000068762.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000068762",
-      "harvestedAt": "2026-12-14T07:25:25.814Z",
+      "harvestedAt": "2026-12-15T13:44:09.355Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3546,7 +3429,7 @@
       "image": "02_data/assets/trimmed/G000067188.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067188",
-      "harvestedAt": "2026-12-14T07:25:33.388Z",
+      "harvestedAt": "2026-12-15T13:44:17.144Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3576,13 +3459,8 @@
       "sizes": null,
       "title": "16평 올클린 디아트 공기청정기 | ALL | 셀프관리, 다크그린 | ACL16C2ASKZG | SK매직몰",
       "priceCandidates": [
-        9950,
         11450,
-        13200,
-        17950,
         22900,
-        23450,
-        25450,
         35900
       ],
       "promo": [
@@ -3600,7 +3478,7 @@
       "image": "02_data/assets/trimmed/G000067187.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067187",
-      "harvestedAt": "2026-12-14T07:25:38.620Z",
+      "harvestedAt": "2026-12-15T13:44:22.865Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3654,7 +3532,7 @@
       "image": "02_data/assets/trimmed/G000067186.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067186",
-      "harvestedAt": "2026-12-14T07:25:44.219Z",
+      "harvestedAt": "2026-12-15T13:44:29.007Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3709,7 +3587,7 @@
       "image": "02_data/assets/trimmed/G000067380.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000067380",
-      "harvestedAt": "2026-12-14T07:25:49.597Z",
+      "harvestedAt": "2026-12-15T13:44:36.415Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3764,7 +3642,7 @@
       "image": "02_data/assets/trimmed/G000062559.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000062559",
-      "harvestedAt": "2026-12-14T07:25:54.393Z",
+      "harvestedAt": "2026-12-15T13:44:41.961Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3817,7 +3695,7 @@
       "image": "02_data/assets/trimmed/G000060125.png",
       "category": "공기청정기",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000060125",
-      "harvestedAt": "2026-12-14T07:25:59.453Z",
+      "harvestedAt": "2026-12-15T13:44:48.062Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3828,7 +3706,7 @@
       "kind": "bidet",
       "care": "방문관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 5,
       "ice": false,
       "base": 26900,
@@ -3847,13 +3725,8 @@
       "sizes": null,
       "title": "올클린 케어 비데 | 구독 | 방문관리 | BIDS51DR15WH | SK매직몰",
       "priceCandidates": [
-        9950,
         11950,
-        13200,
-        17950,
-        23450,
         23900,
-        25450,
         26900
       ],
       "promo": [
@@ -3872,7 +3745,7 @@
       "image": "02_data/assets/trimmed/G000069623.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069623",
-      "harvestedAt": "2026-12-14T07:26:05.599Z",
+      "harvestedAt": "2026-12-15T13:44:54.364Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3883,7 +3756,7 @@
       "kind": "bidet",
       "care": "방문관리",
       "feature": "Lite",
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 6,
       "ice": false,
       "base": 21900,
@@ -3899,13 +3772,8 @@
       "title": "풀스텐 스파 비데 | 구독 | Lite(방문주기12개월), FULL 스테인리스 노즐, 와이드좌욕. | BIDF17DR43WH | SK매직몰",
       "priceCandidates": [
         7000,
-        9950,
-        13200,
         14900,
-        17950,
         21900,
-        23450,
-        25450,
         504000
       ],
       "promo": [
@@ -3924,7 +3792,7 @@
       "image": "02_data/assets/trimmed/G000066592.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000066592",
-      "harvestedAt": "2026-12-14T07:26:10.096Z",
+      "harvestedAt": "2026-12-15T13:45:00.102Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3935,7 +3803,7 @@
       "kind": "bidet",
       "care": "방문관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 6,
       "ice": false,
       "base": 22900,
@@ -3951,13 +3819,8 @@
       "title": "풀스텐 케어 비데 | 구독 | Lite(방문주기12개월) | BIDS17DR64WH | SK매직몰",
       "priceCandidates": [
         7000,
-        9950,
-        13200,
         15900,
-        17950,
         22900,
-        23450,
-        25450,
         504000
       ],
       "promo": [
@@ -3976,7 +3839,7 @@
       "image": "02_data/assets/trimmed/G000068961.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000068961",
-      "harvestedAt": "2026-12-14T07:26:16.793Z",
+      "harvestedAt": "2026-12-15T13:45:07.842Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -3987,7 +3850,7 @@
       "kind": "bidet",
       "care": "방문관리",
       "feature": "Lite",
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 5,
       "ice": false,
       "base": 24900,
@@ -4003,13 +3866,8 @@
       "title": "위글위글 풀스텐 스파 비데 | ALL | Lite(방문주기12개월), FULL 스테인리스 노즐, 와이드좌욕. | BIDF17DR54WW | SK매직몰",
       "priceCandidates": [
         9000,
-        9950,
-        13200,
         15900,
-        17950,
-        23450,
         24900,
-        25450,
         540000
       ],
       "promo": [
@@ -4028,7 +3886,7 @@
       "image": "02_data/assets/trimmed/G000068781.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000068781",
-      "harvestedAt": "2026-12-14T07:26:20.982Z",
+      "harvestedAt": "2026-12-15T13:45:13.146Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4039,7 +3897,7 @@
       "kind": "bidet",
       "care": "방문관리",
       "feature": "저수압용",
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 3,
       "ice": false,
       "base": 23900,
@@ -4054,12 +3912,7 @@
       "sizes": null,
       "title": "파워업 에코 비데 | ALL | 방문관리, 저수압용 | BID096PR46WH | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
-        17950,
-        23450,
-        23900,
-        25450
+        23900
       ],
       "promo": [
         "사은품",
@@ -4077,7 +3930,7 @@
       "image": "02_data/assets/trimmed/G000020604.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000020604",
-      "harvestedAt": "2026-12-14T07:26:24.942Z",
+      "harvestedAt": "2026-12-15T13:45:17.457Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4129,7 +3982,7 @@
       "image": "02_data/assets/trimmed/G000069136.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069136",
-      "harvestedAt": "2026-12-14T07:26:29.770Z",
+      "harvestedAt": "2026-12-15T13:45:23.447Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4181,7 +4034,7 @@
       "image": "02_data/assets/trimmed/G000069041.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069041",
-      "harvestedAt": "2026-12-14T07:26:34.793Z",
+      "harvestedAt": "2026-12-15T13:45:29.557Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4208,8 +4061,13 @@
       "title": "풀스텐 베이직 비데 | 구독 | 방문관리, FULL 스테인리스 노즐, 와이드좌욕. | BID060NB16WH | SK매직몰",
       "priceCandidates": [
         6000,
+        9950,
+        13200,
         16900,
+        17950,
         22900,
+        23450,
+        25450,
         432000
       ],
       "promo": [
@@ -4228,7 +4086,7 @@
       "image": "02_data/assets/trimmed/G000070186.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070186",
-      "harvestedAt": "2026-12-14T07:26:40.596Z",
+      "harvestedAt": "2026-12-15T13:45:38.046Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4280,7 +4138,7 @@
       "image": "02_data/assets/trimmed/G000069032.png",
       "category": "비데",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069032",
-      "harvestedAt": "2026-12-14T07:26:45.491Z",
+      "harvestedAt": "2026-12-15T13:45:43.474Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4291,7 +4149,7 @@
       "kind": "bed",
       "care": "셀프관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 27900,
@@ -4310,13 +4168,8 @@
       "sizes": null,
       "title": "워커힐 클라우드 매트리스 | 구독 | (슈퍼싱글, 퀸, 킹) 셀프관리 | MATSM430RLWH | SK매직몰",
       "priceCandidates": [
-        9950,
         11450,
-        13200,
-        17950,
         22900,
-        23450,
-        25450,
         27900
       ],
       "promo": [
@@ -4335,7 +4188,7 @@
       "image": "02_data/assets/trimmed/G000069406.png",
       "category": "매트리스",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069406",
-      "harvestedAt": "2026-12-14T07:26:50.422Z",
+      "harvestedAt": "2026-12-15T13:45:49.572Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4346,7 +4199,7 @@
       "kind": "bed",
       "care": "셀프관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 24900,
@@ -4366,12 +4219,8 @@
       "title": "워커힐 스위트 매트리스 | 구독 | (슈퍼싱글, 퀸, 킹) 셀프관리 | MATSM230RSBR | SK매직몰",
       "priceCandidates": [
         9950,
-        13200,
-        17950,
         19900,
-        23450,
-        24900,
-        25450
+        24900
       ],
       "promo": [
         "사은품",
@@ -4389,7 +4238,7 @@
       "image": "02_data/assets/trimmed/G000069422.png",
       "category": "매트리스",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069422",
-      "harvestedAt": "2026-12-14T07:26:56.125Z",
+      "harvestedAt": "2026-12-15T13:45:54.962Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4400,7 +4249,7 @@
       "kind": "bed",
       "care": "셀프관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 20900,
@@ -4420,13 +4269,8 @@
       "title": "워커힐 스탠다드 매트리스 | 구독 | (슈퍼싱글, 퀸) 셀프관리 | MATSM730RZOM | SK매직몰",
       "priceCandidates": [
         7950,
-        9950,
-        13200,
         15900,
-        17950,
-        20900,
-        23450,
-        25450
+        20900
       ],
       "promo": [
         "사은품",
@@ -4444,7 +4288,7 @@
       "image": "02_data/assets/trimmed/G000069429.png",
       "category": "매트리스",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069429",
-      "harvestedAt": "2026-12-14T07:27:01.504Z",
+      "harvestedAt": "2026-12-15T13:46:00.529Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4455,7 +4299,7 @@
       "kind": "bed",
       "care": "방문관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 33900,
@@ -4474,12 +4318,7 @@
       "sizes": null,
       "title": "워커힐 클라우드 매트리스 | 구독 | (슈퍼싱글, 퀸, 킹) 방문관리 | MATSM430RLWH | SK매직몰",
       "priceCandidates": [
-        9950,
-        13200,
         14450,
-        17950,
-        23450,
-        25450,
         28900,
         33900
       ],
@@ -4499,7 +4338,7 @@
       "image": "02_data/assets/trimmed/G000069405.png",
       "category": "매트리스",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069405",
-      "harvestedAt": "2026-12-14T07:27:06.588Z",
+      "harvestedAt": "2026-12-15T13:46:06.816Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4510,7 +4349,7 @@
       "kind": "bed",
       "care": "방문관리",
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 28900,
@@ -4529,13 +4368,8 @@
       "sizes": null,
       "title": "워커힐 스위트 매트리스 | 구독 | (슈퍼싱글, 퀸, 킹) 방문관리 | MATSM230RSBR | SK매직몰",
       "priceCandidates": [
-        9950,
         11950,
-        13200,
-        17950,
-        23450,
         23900,
-        25450,
         28900
       ],
       "promo": [
@@ -4554,7 +4388,7 @@
       "image": "02_data/assets/trimmed/G000070071.png",
       "category": "매트리스",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000070071",
-      "harvestedAt": "2026-12-14T07:27:12.027Z",
+      "harvestedAt": "2026-12-15T13:46:13.410Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4609,7 +4443,7 @@
       "image": "02_data/assets/trimmed/G000069421.png",
       "category": "매트리스",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069421",
-      "harvestedAt": "2026-12-14T07:27:17.262Z",
+      "harvestedAt": "2026-12-15T13:46:19.148Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4618,9 +4452,9 @@
       "model": "MATSH510RKWH",
       "name": "수납형 프레임",
       "kind": "bed",
-      "care": "셀프관리",
+      "care": null,
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 22900,
@@ -4640,13 +4474,8 @@
       "title": "수납형 프레임 | 구독 | (슈퍼싱글, 퀸) | MATSH510RKWH | SK매직몰",
       "priceCandidates": [
         8950,
-        9950,
-        13200,
         17900,
-        17950,
-        22900,
-        23450,
-        25450
+        22900
       ],
       "promo": [
         "사은품",
@@ -4664,18 +4493,18 @@
       "image": "02_data/assets/trimmed/G000069431.png",
       "category": "프레임",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069431",
-      "harvestedAt": "2026-12-14T07:27:21.921Z",
+      "harvestedAt": "2026-12-15T13:46:23.777Z",
       "needsPriceConfirm": false,
-      "needsReview": false
+      "needsReview": true
     },
     {
       "goodsId": "G000069433",
       "model": "MATSH520RKIV",
       "name": "패브릭 헤드보드",
       "kind": "bed",
-      "care": "셀프관리",
+      "care": null,
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 22900,
@@ -4695,13 +4524,8 @@
       "title": "패브릭 헤드보드 | 구독 | (슈퍼싱글, 퀸, 킹) | MATSH520RKIV | SK매직몰",
       "priceCandidates": [
         8950,
-        9950,
-        13200,
         17900,
-        17950,
-        22900,
-        23450,
-        25450
+        22900
       ],
       "promo": [
         "사은품",
@@ -4719,18 +4543,18 @@
       "image": "02_data/assets/trimmed/G000069433.png",
       "category": "프레임",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069433",
-      "harvestedAt": "2026-12-14T07:27:26.154Z",
+      "harvestedAt": "2026-12-15T13:46:28.320Z",
       "needsPriceConfirm": false,
-      "needsReview": false
+      "needsReview": true
     },
     {
       "goodsId": "G000069442",
       "model": "MATSF530RKBE",
       "name": "PVC 레더 파운데이션",
       "kind": "bed",
-      "care": "셀프관리",
+      "care": null,
       "feature": null,
-      "color": "내추럴 화이트",
+      "color": null,
       "term": 7,
       "ice": false,
       "base": 15900,
@@ -4750,13 +4574,8 @@
       "title": "PVC 레더 파운데이션 | 구독 | (슈퍼싱글, 퀸, 킹) | MATSF530RKBE | SK매직몰",
       "priceCandidates": [
         5450,
-        9950,
         10900,
-        13200,
-        15900,
-        17950,
-        23450,
-        25450
+        15900
       ],
       "promo": [
         "사은품",
@@ -4774,9 +4593,9 @@
       "image": "02_data/assets/trimmed/G000069442.png",
       "category": "프레임",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069442",
-      "harvestedAt": "2026-12-14T07:27:30.161Z",
+      "harvestedAt": "2026-12-15T13:46:33.607Z",
       "needsPriceConfirm": false,
-      "needsReview": false
+      "needsReview": true
     },
     {
       "goodsId": "G000069439",
@@ -4824,7 +4643,7 @@
       "image": "02_data/assets/trimmed/G000069439.png",
       "category": "프레임",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069439",
-      "harvestedAt": "2026-12-14T07:27:34.495Z",
+      "harvestedAt": "2026-12-15T13:46:38.071Z",
       "needsPriceConfirm": false,
       "needsReview": true
     },
@@ -4874,7 +4693,7 @@
       "image": "02_data/assets/trimmed/G000069436.png",
       "category": "프레임",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069436",
-      "harvestedAt": "2026-12-14T07:27:38.555Z",
+      "harvestedAt": "2026-12-15T13:46:42.717Z",
       "needsPriceConfirm": false,
       "needsReview": true
     },
@@ -4904,11 +4723,7 @@
       "sizes": null,
       "title": "초소형 라이트 직수 정수기 | 구독 | 셀프관리, 냉온정, 화이트 | WPUJAC125SNW | SK매직몰",
       "priceCandidates": [
-        9950,
         13200,
-        17950,
-        23450,
-        25450,
         26400,
         46900
       ],
@@ -4928,7 +4743,7 @@
       "image": "02_data/assets/trimmed/G000069527.png",
       "category": "필터 정기배송",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069527",
-      "harvestedAt": "2026-12-14T07:27:43.667Z",
+      "harvestedAt": "2026-12-15T13:46:48.339Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -4958,13 +4773,8 @@
       "sizes": null,
       "title": "16평 올클린 디아트 공기청정기 | 구독 | 셀프관리, 오트밀 베이지 | ACL16C1ASKOB | SK매직몰",
       "priceCandidates": [
-        9950,
         11450,
-        13200,
-        17950,
         22900,
-        23450,
-        25450,
         35900
       ],
       "promo": [
@@ -4983,7 +4793,7 @@
       "image": "02_data/assets/trimmed/G000069126.png",
       "category": "필터 정기배송",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069126",
-      "harvestedAt": "2026-12-14T07:27:47.538Z",
+      "harvestedAt": "2026-12-15T13:46:52.431Z",
       "needsPriceConfirm": false,
       "needsReview": false
     },
@@ -5038,7 +4848,7 @@
       "image": "02_data/assets/trimmed/G000069526.png",
       "category": "필터 정기배송",
       "sourceUrl": "https://www.skmagic.com/goods/indexGoodsDetail?goodsId=G000069526",
-      "harvestedAt": "2026-12-14T07:27:52.690Z",
+      "harvestedAt": "2026-12-15T13:46:57.743Z",
       "needsPriceConfirm": false,
       "needsReview": false
     }
